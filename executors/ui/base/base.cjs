@@ -16,7 +16,7 @@ class UIBase {
 
     }
     /**
-     * @typedef {import("../../api/reporter/protocol").ReporterBase} ReporterBase
+     * @typedef {import("../../../api/reporter/protocol").ReporterBase} ReporterBase
      * @param {import("@kyo-kan/engine/protocol/classes").Context<ReporterBase>} context
      * @param {any} request
      * @param {{fixded:any} | {bordKey:string}} options

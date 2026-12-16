@@ -1,4 +1,4 @@
-const { UIBase } = require("../base.cjs")
+const { UIBase } = require("../base/base.cjs")
 
 /**
  * @typedef {import("@kyo-kan/engine/protocol/types").Executor.WithEnter} WithEnter
